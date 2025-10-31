@@ -8,6 +8,8 @@ Challenges et puzzles listés avec lien vers la page Codingame :
 
 - Challenge
   - Hypersonic — https://www.codingame.com/multiplayer/bot-programming/hypersonic
+  - The Accountant - https://www.codingame.com/contests/the-accountant
+  C'est le challenge que j'avais le mieux réussi, j'ai terminé 155e/4577 mais il n'est plus executable sur le site.
 
 - Puzzles (Hard / Training)
   - TAN Network — https://www.codingame.com/training/hard/tan-network
